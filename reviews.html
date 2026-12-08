@@ -1,0 +1,83 @@
+<!DOCTYPE HTML>
+<HTML>
+	<HEAD>
+		<TITLE>Відгуки</TITLE>
+			<meta charset="UTF-8">
+			<meta name = "description" content=" ">
+			<meta name = "keywords" content=" ">
+			<link rel="stylesheet" href="style.css">
+			<link rel="icon" type="image/jpeg" href="Логотип.jpg">
+	</HEAD>
+<BODY>
+<header>
+        <a href="index.html" class="logo-box">
+            <img src="Логотип.jpg" alt="AURA DANCE логотип">
+            <span>AURA DANCE</span>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="styles_block.html">Стилі</a></li>
+                <li><a href="teachers.html">Педагоги</a></li>
+                <li><a href="schedule.html">Розклад</a></li>
+                <li><a href="shop.html">Магазин</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Відгуки <span>наших учнів</span></h1>
+
+        <div class="review-block">
+            <p>«Прийшла на High Heels абсолютно з нуля, дуже хвилювалася, що не зможу встояти на підборах. Але вже через місяць я зняла своє перше відео! Неймовірна атмосфера в студії.»</p>
+            <div class="review-author">— Дарина, група High Heels</div>
+        </div>
+
+        <div class="review-block">
+            <p>«Дуже круті тренування з Jazz-Funk! Після пар чи роботи це найкращий спосіб перезавантажити голову і зарядитися позитивом. Окремий плюс за стильні фірмові штани з магазину студії.»</p>
+            <div class="review-author">— Катерина, група Jazz-Funk</div>
+        </div>
+
+        <div class="review-block">
+            <p>«Обожнюю залу AURA за круте світло для зйомок та класний колектив. Завжди чекаю на тренування з Choreo!»</p>
+            <div class="review-author">— Владислав, група Choreo</div>
+        </div>
+    </main>
+<div class="form-block">
+            <h2>Залишити <span>свій відгук</span></h2>
+            <form id="reviewForm">
+                
+                <div class="form-group">
+                    <label for="user-name">Ваше ім'я:</label>
+                    <input type="text" id="user-name" placeholder="Введіть ваше ім'я" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="dance-direction">Оберіть групу або розділ:</label>
+                    <select id="dance-direction">
+                        <option value="Choreo">група Choreo</option>
+                        <option value="Jazz-Funk">група Jazz-Funk</option>
+                        <option value="High Heels">група High Heels</option>
+                        <option value="Hip Hop">група Hip Hop</option>
+                        <option value="відгук про сайт">відгук про сайт</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="review-text">Ваш відгук:</label>
+                    <textarea id="review-text" rows="4" placeholder="Напишіть ваші враження..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Опублікувати відгук</button>
+            </form>
+        </div>
+    <footer>
+         <p>&copy; 2026 Танцювальна студія AURA DANCE. Гармота Марія. 050-708-55-56.</p>
+    </footer>
+
+
+
+
+</BODY>
+</HTML>
